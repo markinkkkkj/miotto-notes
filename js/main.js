@@ -15,6 +15,7 @@ function linkCard(note) {
   card.href = note.url;
   card.target = "_blank";
   card.rel = "noopener";
+  if (note.download) card.download = "";
 
   card.appendChild(el("span", "kind", note.kind));
 

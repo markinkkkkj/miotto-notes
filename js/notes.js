@@ -8,6 +8,7 @@
  *   title — título do material
  *   desc  — descrição curta
  *   url   — link de destino
+ *   download — (opcional) true para baixar o arquivo em vez de abrir
  */
 const NOTES = [
   {
@@ -21,5 +22,12 @@ const NOTES = [
     title: "Apresentação do TCC",
     desc: "Trabalho de Conclusão de Curso",
     url: "https://docs.google.com/presentation/d/1dx_Vp2iZwtDauOQjnL74ZnWcVPqEuIFcSRfTx3RzXxs/edit?usp=sharing",
+  },
+  {
+    kind: "pdf",
+    title: "A Fronteira da IA não textual",
+    desc: "Tópicos em Sistemas de Informação · download do PDF",
+    url: "pdf/a-fronteira-da-ia-nao-textual.pdf",
+    download: true,
   },
 ];
